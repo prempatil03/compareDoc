@@ -1,0 +1,5 @@
+Hello world
+This is the right file.
+Line three stays.
+Value: new
+End.
