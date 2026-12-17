@@ -11,7 +11,7 @@ Original product. Compare is read-only until you take merge pieces (left → rig
 
 ## Status
 
-**Phase 0** — repository layout, virtualenv, sample fixtures. Feature engines come in Phase 1+.
+**Phase 1** — text compare engine, local reader, and command line. Folder compare and desktop UI come next.
 
 ## Setup
 
@@ -45,6 +45,15 @@ compare_tool/
 ```bash
 pytest
 ```
+
+## Compare from the command line
+
+```bash
+python -m compare_tool path\to\left.txt path\to\right.txt
+python -m compare_tool --left-text "alpha" --right-text "beta"
+```
+
+Exit code `0` means the texts match, `1` means differences, `2` means a read error.
 
 ## Licence
 
