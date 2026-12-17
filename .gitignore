@@ -38,3 +38,7 @@ backups/
 
 # PyInstaller
 *.spec
+
+# Local mockups and scratch files, not part of the app
+design-samples/
+*.tmp
